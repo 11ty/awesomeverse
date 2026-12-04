@@ -1,0 +1,34 @@
+{
+	"comments": [
+		{
+			"id": "117723725622338620",
+			"parentId": 0,
+			"url": "https://mastodon.social/@webawesome/117723725622338620",
+			"author": {
+				"name": "Web Awesome",
+				"url": "https://mastodon.social/@webawesome",
+				"avatarUrl": "https://files.mastodon.social/accounts/avatars/115/270/996/054/162/025/original/9337c79b15adc441.jpg"
+			},
+			"date": "2026-12-03T18:11:36.924Z",
+			"content": "<p>Get the deets in the docs: <a href=\"https://webawesome.com/docs/components/code-highlighter#language\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">webawesome.com/docs/components</span><span class=\"invisible\">/code-highlighter#language</span></a></p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117723728208586825",
+			"parentId": "117723725622338620",
+			"url": "https://mastodon.social/@webawesome/117723728208586825",
+			"author": {
+				"name": "Web Awesome",
+				"url": "https://mastodon.social/@webawesome",
+				"avatarUrl": "https://files.mastodon.social/accounts/avatars/115/270/996/054/162/025/original/9337c79b15adc441.jpg"
+			},
+			"date": "2026-12-03T18:12:16.384Z",
+			"content": "<p>And the markup behind the video...</p><p>One element, and language=&quot;js&quot; does the highlighting. Every color is a CSS custom property, so B.Y.O.E.T. (bring your own editor theme).</p>",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"comments": 1,
+		"via": "fediverse"
+	}
+}

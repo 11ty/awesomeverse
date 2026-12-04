@@ -12,13 +12,16 @@ metadata:
     - latest
   license: MIT
   repository: https://github.com/11ty/eleventy-server-browsersync
+  deprecated: >-
+    No longer updated. See https://www.11ty.dev/docs/server-browsersync/ for a
+    simple workaround using browser-sync directly.
   tags:
     - eleventy
     - server
   uuid: 11ty/import::npm::@11ty/eleventy-server-browsersync::2.0.0
   type: npm
   url: https://www.npmjs.com/package/@11ty/eleventy-server-browsersync/v/2.0.0
-  importHash: 94762db880738c46
+  importHash: ec172bdfcb52a170
 tags:
   - eleventy
   - server
