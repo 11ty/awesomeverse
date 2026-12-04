@@ -7,7 +7,7 @@ metadata:
   uuid: 11ty/import::atom::https://www.11ty.dev/blog/review-2025/
   type: atom
   url: https://www.11ty.dev/blog/review-2025/
-  importHash: b4ed050a25482bb5
+  importHash: 2ce9c11eb3807b2a
 ---
 It was _another huge_ year for 11ty. We shipped _177 releases_ (73% more than 2024) across the full `11ty/*` suite. We closed 804 issues (15% more than 2024). We reduced core’s [dependency count by 28% and weight by 22%](https://www.11ty.dev/blog/dependency-watch/). More folks are building with Eleventy than ever: our year-over-year npm downloads (for only core) are up by 51%! **Eight years into this roller coaster of an open source project and it still feels like we’re just getting started!**
 
@@ -59,7 +59,7 @@ Across all of `11ty/*` we’ve shipped so many things!
 -   Long overdue [v1.0 of Eleventy Navigation](https://github.com/11ty/eleventy-navigation/releases/tag/v1.0.0) to create hierarchical navigation menus in Eleventy.
 -   Both [v6](https://github.com/11ty/eleventy-plugin-vite/releases/tag/v6.0.0) and [v7 of the Eleventy Vite Plugin](https://github.com/11ty/eleventy-plugin-vite/releases/tag/v7.0.0) continues use of Eleventy with Vite (thank you to our lovely maintainer [Kilian Finger](https://www.kilianfinger.com/) for these!)
 -   [Parse Date Strings v2.0](https://github.com/11ty/parse-date-strings/releases/tag/v2.0.0) is used to add RFC-9557 (Temporal API) date parsing support to Eleventy’s `date` property.
--   [`<is-land>` v5.0](https://github.com/11ty/is-land/releases/tag/v5.0.0) is a lazy loader for component code in any web site.
+-   [`<is-land>` v5.0](https://github.com/11ty/is-land/releases/tag/v5.0.0) is a lazy loader for component code in any website.
 -   [Eleventy Font Awesome v1.0](https://github.com/11ty/eleventy-plugin-font-awesome/releases/tag/v1.0.0) allows use of hyper-optimized tree-shaken Font Awesome SVG icons in Eleventy projects.
 -   Pulling some dependencies in-house for maintenance and cleanup:
     -   [Recursive Copy v4.0](https://github.com/11ty/recursive-copy/releases/tag/v4.0.0) and [v5.0](https://github.com/11ty/recursive-copy/releases/tag/v5.0.0) (facilitates our passthrough copy feature)

@@ -1,0 +1,23 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:uocu7waljw6y5e474k26n7ve/app.bsky.feed.post/3n3tz66donk2f",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/webawesome.com/post/3n3tz66donk2f",
+			"author": {
+				"name": "Web Awesome",
+				"url": "https://bsky.app/profile/webawesome.com",
+				"avatarUrl": "bafkreifmutcbbb4zymyndqeiv2itp-mpEBSdL0x2Ga.webp"
+			},
+			"date": "2026-12-04T14:35:06.343Z",
+			"content": "<p>Click to tick up your knowledge in the docs: <a href=\"https://webawesome.com/docs/components/number-ticker\">webawesome.com/docs/compone...</a></p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 1,
+		"comments": 1,
+		"quotes": 1,
+		"via": "bluesky"
+	}
+}

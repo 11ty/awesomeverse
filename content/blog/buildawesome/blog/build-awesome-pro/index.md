@@ -7,9 +7,9 @@ metadata:
   uuid: 11ty/import::atom::https://www.11ty.dev/blog/build-awesome-pro/
   type: atom
   url: https://www.11ty.dev/blog/build-awesome-pro/
-  importHash: a0361a4957d7dedf
+  importHash: 4f043be4f19c19ac
 ---
-We’re trying to make it easier for anyone to build, publish, and maintain web sites and today we’ve [launched a Kickstarter](https://www.kickstarter.com/projects/fontawesome/build-awesome-pro?ref=43ttgb) with that goal in mind!
+We’re trying to make it easier for anyone to build, publish, and maintain websites and today we’ve [launched a Kickstarter](https://www.kickstarter.com/projects/fontawesome/build-awesome-pro?ref=43ttgb) with that goal in mind!
 
 Where should you start?
 
