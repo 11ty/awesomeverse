@@ -25,19 +25,6 @@
 			"date": "2026-12-03T18:03:29.298Z",
 			"content": "<p>And the markup behind the video...</p>\n<p>One element, and language=\"js\" does the highlighting. Every color is a CSS custom property, so B.Y.O.E.T. (bring your own editor theme).</p>\n<img src=\"bafkreifodruddhwxpifhqdy3rqzeu-WttS9YAneTuV.webp\" alt=\"A code editor window titled wa-code-highlighter-deploy-js.html, on an orange background, with the Create logo in the corner. Eight numbered lines of HTML. Line 1: an opening wa-code-highlighter tag with language=&quot;js&quot; and label=&quot;deploy.js&quot;. Line 2: comment, &quot;No deploys before coffee&quot;. Line 3: const cups equals await countCups(). Line 4 is blank. Line 5: if cups is less than 2, open brace. Line 6: throw new Error, with the string &quot;Need coffee&quot;. Line 7: closing brace. Line 8: the closing wa-code-highlighter tag.\">",
 			"via": "bluesky"
-		},
-		{
-			"id": "at://did:plc:dl3y2frbjugniccyngrnvnbi/app.bsky.feed.post/3n3rufkifzx2a",
-			"parentId": "at://did:plc:uocu7waljw6y5e474k26n7ve/app.bsky.feed.post/3n3rudumwl22n",
-			"url": "https://bsky.app/profile/amogarotosfeios.bsky.social/post/3n3rufkifzx2a",
-			"author": {
-				"name": "diego dias",
-				"url": "https://bsky.app/profile/amogarotosfeios.bsky.social",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dl3y2frbjugniccyngrnvnbi/bafkreif2crwtblencttlzoajw7yipp5beqwbdhf4jxzlzuljmq2xy3t4te"
-			},
-			"date": "2026-12-03T18:04:25.712Z",
-			"content": "<p>Stand with a father trying to protect his family. See my profile.</p>",
-			"via": "bluesky"
 		}
 	],
 	"counts": {

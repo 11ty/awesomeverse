@@ -3,20 +3,5 @@
 		"likes": 1,
 		"comments": 1,
 		"via": "bluesky"
-	},
-	"comments": [
-		{
-			"id": "at://did:plc:dl3y2frbjugniccyngrnvnbi/app.bsky.feed.post/3n3rufkifzx2a",
-			"parentId": 0,
-			"url": "https://bsky.app/profile/amogarotosfeios.bsky.social/post/3n3rufkifzx2a",
-			"author": {
-				"name": "diego dias",
-				"url": "https://bsky.app/profile/amogarotosfeios.bsky.social",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dl3y2frbjugniccyngrnvnbi/bafkreif2crwtblencttlzoajw7yipp5beqwbdhf4jxzlzuljmq2xy3t4te"
-			},
-			"date": "2026-12-03T18:04:25.712Z",
-			"content": "<p>Stand with a father trying to protect his family. See my profile.</p>",
-			"via": "bluesky"
-		}
-	]
+	}
 }
