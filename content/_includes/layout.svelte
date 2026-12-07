@@ -367,7 +367,7 @@ more.addEventListener("click", showMore);`;
 	.activity-segment--build { --brand: #00a776; }
 	.activity-segment--web { --brand: #f36945; }
 	.activity-segment--font { --brand: #548cd8; }
-	.activity-legend { flex-shrink: 0; width: 1.2em; height: 1.2em; border-radius: 50%; background: var(--brand); }
+	.activity-legend { flex-shrink: 0; width: 1em; height: 1em; border-radius: 50%; background: var(--brand); }
 	/* Sits on top of the full-opacity part of the bar */
 	.activity-count { position: absolute; inset-inline: 0; bottom: calc((100% - 1.25rem) * var(--level)); color: color-mix(in srgb, var(--text) 70%, var(--muted)); font-size: .65rem; line-height: 1.4; text-align: center; white-space: nowrap; }
 	.activity-label { display: block; padding-top: .25rem; border-top: 1px solid var(--border); text-align: center; white-space: nowrap; }
@@ -377,7 +377,7 @@ more.addEventListener("click", showMore);`;
 	.activity-year { display: flex; align-items: center; gap: .35rem; min-width: 0; font-size: .65rem; }
 	.activity-year::after { content: ""; flex-grow: 1; border-top: 1px solid var(--border); }
 	/* Tinted border matches the post cards; the total keeps a transparent one so heights line up */
-	.activity-legend-item { display: inline-flex; align-items: center; gap: .45em; padding: .2em .75em .2em .225em; border: 1px solid color-mix(in srgb, var(--brand) 35%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--brand) 8%, transparent); color: var(--text); line-height: 1.25; }
+	.activity-legend-item { display: inline-flex; align-items: center; gap: .45em; padding: .2em .5em .2em .325em; border: 1px solid color-mix(in srgb, var(--brand) 35%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--brand) 8%, transparent); color: var(--text); line-height: 1.25; }
 	.activity-legend-item--total { border-color: transparent; background: none; }
 	.activity-legend-count { font-weight: 600; font-variant-numeric: tabular-nums; }
 	.activity-caption { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .5rem; }
