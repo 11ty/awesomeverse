@@ -367,7 +367,7 @@ more.addEventListener("click", showMore);`;
 	.activity-segment--build { --brand: #00a776; }
 	.activity-segment--web { --brand: #f36945; }
 	.activity-segment--font { --brand: #548cd8; }
-	.activity-legend { display: inline-block; width: .65em; height: .65em; border-radius: 50%; background: var(--brand); }
+	.activity-legend { flex-shrink: 0; width: 1.2em; height: 1.2em; border-radius: 50%; background: var(--brand); }
 	/* Sits on top of the full-opacity part of the bar */
 	.activity-count { position: absolute; inset-inline: 0; bottom: calc((100% - 1.25rem) * var(--level)); color: color-mix(in srgb, var(--text) 70%, var(--muted)); font-size: .65rem; line-height: 1.4; text-align: center; white-space: nowrap; }
 	.activity-label { display: block; padding-top: .25rem; border-top: 1px solid var(--border); text-align: center; white-space: nowrap; }
@@ -376,9 +376,10 @@ more.addEventListener("click", showMore);`;
 	/* Line from the year across its months */
 	.activity-year { display: flex; align-items: center; gap: .35rem; min-width: 0; font-size: .65rem; }
 	.activity-year::after { content: ""; flex-grow: 1; border-top: 1px solid var(--border); }
-	.activity-legend-item { display: inline-flex; align-items: center; gap: .35em; padding: .15em .65em; border-radius: 999px; background: color-mix(in srgb, var(--brand) 12%, transparent); color: var(--text); }
-	.activity-legend-item--total { background: none; }
-	.activity-legend-count { font-weight: 600; }
+	/* Tinted border matches the post cards; the total keeps a transparent one so heights line up */
+	.activity-legend-item { display: inline-flex; align-items: center; gap: .45em; padding: .2em .75em .2em .225em; border: 1px solid color-mix(in srgb, var(--brand) 35%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--brand) 8%, transparent); color: var(--text); line-height: 1.25; }
+	.activity-legend-item--total { border-color: transparent; background: none; }
+	.activity-legend-count { font-weight: 600; font-variant-numeric: tabular-nums; }
 	.activity-caption { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .5rem; }
 	@media (max-width: 40em) {
 		.activity-count { display: none; }
@@ -464,19 +465,24 @@ more.addEventListener("click", showMore);`;
 	.post-source--hackernews { --accent: var(--hackernews); }
 	.post-source--blog { --accent: var(--blog); }
 	.post-source--podcast { --accent: var(--podcast); }
-	/* Second stripe beside the primary source border */
-	.post { background: linear-gradient(to right, color-mix(in srgb, var(--service, var(--surface)) 2%, var(--surface)), var(--surface)); }
-	.post.post--crosspost { background: linear-gradient(to right, color-mix(in srgb, var(--service) 2%, var(--surface)), color-mix(in srgb, var(--crosspost-accent) 2%, var(--surface))); box-shadow: inset 1px 0 0 var(--surface), inset 4px 0 0 var(--crosspost-accent), var(--card-shadow); }
+	/* Service-tinted border, blending into the second service color for cross-posts */
+	.post {
+		--border-start: color-mix(in srgb, var(--service, var(--border)) 60%, var(--border));
+		--border-end: var(--border-start);
+		border: 2px solid transparent;
+		background: linear-gradient(var(--surface)) padding-box, linear-gradient(to right, var(--border-start), var(--border-end)) border-box;
+	}
+	.post.post--crosspost { --border-end: color-mix(in srgb, var(--crosspost-accent) 60%, var(--border)); }
 	.post-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
-	.post.post--bluesky { --service: var(--bluesky); border-left: 3px solid var(--bluesky); }
-	.post.post--fediverse { --service: var(--fediverse); border-left: 3px solid var(--fediverse); }
-	.post.post--github { --service: var(--github); border-left: 3px solid var(--github); }
-	.post.post--npm { --service: var(--npm); border-left: 3px solid var(--npm); }
-	.post.post--youtube { --service: var(--youtube); border-left: 3px solid var(--youtube); }
-	.post.post--letterboxd { --service: var(--letterboxd); border-left: 3px solid var(--letterboxd); }
-	.post.post--hackernews { --service: var(--hackernews); border-left: 3px solid var(--hackernews); }
-	.post.post--blog { --service: var(--blog); border-left: 3px solid var(--blog); }
-	.post.post--podcast { --service: var(--podcast); border-left: 3px solid var(--podcast); }
+	.post.post--bluesky { --service: var(--bluesky); }
+	.post.post--fediverse { --service: var(--fediverse); }
+	.post.post--github { --service: var(--github); }
+	.post.post--npm { --service: var(--npm); }
+	.post.post--youtube { --service: var(--youtube); }
+	.post.post--letterboxd { --service: var(--letterboxd); }
+	.post.post--hackernews { --service: var(--hackernews); }
+	.post.post--blog { --service: var(--blog); }
+	.post.post--podcast { --service: var(--podcast); }
 	.post-title { margin: .5rem 0 0; font-size: 1.1rem; }
 	.post-title a { color: inherit; text-decoration: none; }
 	.post-title svg { height: 1em; overflow: visible; vertical-align: -.125em; margin-right: .35em; }
