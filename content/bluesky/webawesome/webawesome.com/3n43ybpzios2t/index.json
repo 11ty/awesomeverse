@@ -1,0 +1,22 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:uocu7waljw6y5e474k26n7ve/app.bsky.feed.post/3n43yk2uawc2t",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/webawesome.com/post/3n43yk2uawc2t",
+			"author": {
+				"name": "Web Awesome",
+				"url": "https://bsky.app/profile/webawesome.com",
+				"avatarUrl": "bafkreifmutcbbb4zymyndqeiv2itp-mpEBSdL0x2Ga.webp"
+			},
+			"date": "2026-12-07T18:45:09.510Z",
+			"content": "<p>Dig into the docs on all three...</p>\n<p>&lt;wa-page&gt;: <a href=\"https://webawesome.com/docs/components/page\">webawesome.com/docs/compone...</a><br>\n&lt;wa-toast&gt;: <a href=\"https://webawesome.com/docs/components/toast\">webawesome.com/docs/compone...</a><br>\nCDN setup: <a href=\"https://webawesome.com/docs/#cdn\">webawesome.com/docs/#cdn</a></p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 1,
+		"comments": 1,
+		"via": "bluesky"
+	}
+}
