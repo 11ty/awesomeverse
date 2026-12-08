@@ -1,0 +1,63 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:vedxml2itdawk5orcxuhqn7w/app.bsky.feed.post/3n46fgn7i7k25",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/dakroub.co/post/3n46fgn7i7k25",
+			"author": {
+				"name": "Joe Dakroub",
+				"url": "https://bsky.app/profile/dakroub.co",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:vedxml2itdawk5orcxuhqn7w/bafkreiceozxo6bcvok6yg5lokbmp3fc5ngvcdhlmmqd6nycgtro7hgeovm"
+			},
+			"date": "2026-12-08T17:41:12.655Z",
+			"content": "<p>A Dial component as seen in many audio applications might be interesting.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:uocu7waljw6y5e474k26n7ve/app.bsky.feed.post/3n46fob3hqs2v",
+			"parentId": "at://did:plc:vedxml2itdawk5orcxuhqn7w/app.bsky.feed.post/3n46fgn7i7k25",
+			"url": "https://bsky.app/profile/webawesome.com/post/3n46fob3hqs2v",
+			"author": {
+				"name": "Web Awesome",
+				"url": "https://bsky.app/profile/webawesome.com",
+				"avatarUrl": "bafkreifmutcbbb4zymyndqeiv2itp-mpEBSdL0x2Ga.webp"
+			},
+			"date": "2026-12-08T17:45:28.375Z",
+			"content": "<p>Good idea. Any examples out there that do it particularly well?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:vedxml2itdawk5orcxuhqn7w/app.bsky.feed.post/3n46fw3qkkk25",
+			"parentId": "at://did:plc:uocu7waljw6y5e474k26n7ve/app.bsky.feed.post/3n46fob3hqs2v",
+			"url": "https://bsky.app/profile/dakroub.co/post/3n46fw3qkkk25",
+			"author": {
+				"name": "Joe Dakroub",
+				"url": "https://bsky.app/profile/dakroub.co",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:vedxml2itdawk5orcxuhqn7w/bafkreiceozxo6bcvok6yg5lokbmp3fc5ngvcdhlmmqd6nycgtro7hgeovm"
+			},
+			"date": "2026-12-08T17:49:51.211Z",
+			"content": "<p>macOS's slider component can be presented as a circular slider:<br>\n<a href=\"https://developer.apple.com/design/human-interface-guidelines/sliders\">developer.apple.com/design/human...</a></p>\n<p>ShadCN has one as well:<br>\n<a href=\"https://www.shadcn.io/ui/ark/circular-slider\">www.shadcn.io/ui/ark/circu...</a></p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ec64xv7n5dszeizw56yr6b5h/app.bsky.feed.post/3n46grlvppk2i",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/justinfagnani.com/post/3n46grlvppk2i",
+			"author": {
+				"name": "Justin Fagnani",
+				"url": "https://bsky.app/profile/justinfagnani.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ec64xv7n5dszeizw56yr6b5h/bafkreif2i73jwfh77gngf3yitfvlhceke4xruijblwxcg7e2m4wxin37q4"
+			},
+			"date": "2026-12-08T18:05:14.127Z",
+			"content": "<p>I'd love to see the carousel's pagination broken out into a separate control, for use in things like chats. Google's Antigravity web interface has a nice one that indicates waypoints in the conversation, and has hover-over summaries.</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 2,
+		"reposts": 1,
+		"comments": 2,
+		"quotes": 1,
+		"via": "bluesky"
+	}
+}
