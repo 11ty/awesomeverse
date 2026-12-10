@@ -11,8 +11,6 @@ metadata:
   name: '@11ty/nunjucks'
   version: 4.0.0-alpha.4
   prerelease: true
-  distTags:
-    - alpha
   license: BSD-2-Clause
   repository: https://github.com/11ty/nunjucks
   tags:
@@ -21,7 +19,7 @@ metadata:
   uuid: 11ty/import::npm::@11ty/nunjucks::4.0.0-alpha.4
   type: npm
   url: https://www.npmjs.com/package/@11ty/nunjucks/v/4.0.0-alpha.4
-  importHash: 8219e7c7f77b1e7d
+  importHash: 74cde8b1307df301
 tags:
   - template
   - templating

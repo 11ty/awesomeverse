@@ -8,8 +8,6 @@ date: 2026-11-17T19:29:20.255Z
 metadata:
   name: '@awesome.me/webawesome'
   version: 3.15.0
-  distTags:
-    - latest
   license: MIT
   repository: https://github.com/shoelace-style/webawesome
   tags:
@@ -19,7 +17,7 @@ metadata:
   uuid: 11ty/import::npm::@awesome.me/webawesome::3.15.0
   type: npm
   url: https://www.npmjs.com/package/@awesome.me/webawesome/v/3.15.0
-  importHash: aa2ab08c67d7347f
+  importHash: e6deffd5683c2924
 tags:
   - web-components
   - custom-elements
