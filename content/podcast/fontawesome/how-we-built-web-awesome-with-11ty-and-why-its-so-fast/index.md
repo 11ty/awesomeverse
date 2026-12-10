@@ -6,11 +6,11 @@ authors:
 date: 2025-09-30T18:00:00.000Z
 metadata:
   media:
-    featuredImage: krar1z6ng8dnmlexf1inwztd554f-QbYSnpK7q049.jpeg
+    featuredImage: artworks_cover-r1Uy7m7k56C1.jpg
   uuid: 11ty/import::rss::Buzzsprout-17268471
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17268471-how-we-built-web-awesome-with-11ty-and-why-it-s-so-fast.mp3
-  importHash: 3a3e11d5c6496d8e
+  importHash: f054eaee906a1bde
 ---
 **Build once, run everywhere.**  
 In this full-nerd, front-end-leaning episode of _Podcast Awesome_, Matt sits down with Zach Leatherman (creator of Eleventy) and Konnor Rogers (Web Awesome developer) to chat about how a static site generator just might be the key to building some of the most powerful, performant documentation on the web.

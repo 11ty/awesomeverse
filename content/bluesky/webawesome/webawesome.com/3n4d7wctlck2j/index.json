@@ -1,0 +1,37 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:ec64xv7n5dszeizw56yr6b5h/app.bsky.feed.post/3n4d7xy25q22i",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/justinfagnani.com/post/3n4d7xy25q22i",
+			"author": {
+				"name": "Justin Fagnani",
+				"url": "https://bsky.app/profile/justinfagnani.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ec64xv7n5dszeizw56yr6b5h/bafkreif2i73jwfh77gngf3yitfvlhceke4xruijblwxcg7e2m4wxin37q4"
+			},
+			"date": "2026-12-10T15:46:50.681Z",
+			"content": "<p>Those are nice!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:uocu7waljw6y5e474k26n7ve/app.bsky.feed.post/3n4d7yca4fc2j",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/webawesome.com/post/3n4d7yca4fc2j",
+			"author": {
+				"name": "Web Awesome",
+				"url": "https://bsky.app/profile/webawesome.com",
+				"avatarUrl": "bafkreifmutcbbb4zymyndqeiv2itp-mpEBSdL0x2Ga.webp"
+			},
+			"date": "2026-12-10T15:47:01.362Z",
+			"content": "<p>Dig into the details with the docs: <a href=\"https://webawesome.com/docs/components/ambiance#palette-colors\">webawesome.com/docs/compone...</a></p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 7,
+		"reposts": 1,
+		"comments": 2,
+		"quotes": 1,
+		"via": "bluesky"
+	}
+}
