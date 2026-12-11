@@ -6,11 +6,11 @@ authors:
 date: 2026-11-03T17:00:00.000Z
 metadata:
   media:
-    featuredImage: artworks_large-WpYd48KGuGo5.jpg
+    featuredImage: hcjhohe5x201pz3583kjoi7qkf1j-oDPFyme2kZm1.jpeg
   uuid: 11ty/import::rss::Buzzsprout-20024730
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/20024730-game-boy-meets-icon-grid-introducing-pixel.mp3
-  importHash: ff6d7a73df738189
+  importHash: c132edcf126e63bf
 ---
 What happens when you take icons built to scale cleanly at any size and deliberately make them look like they were drawn on a Game Boy? You get Pixel, Font Awesome’s retro video game–inspired Pro+ icon pack.
 

@@ -6,11 +6,11 @@ authors:
 date: 2026-10-22T14:00:00.000Z
 metadata:
   media:
-    featuredImage: artworks_large-WpYd48KGuGo5.jpg
+    featuredImage: kjl1n57v95292ay2v1k9di8fsf6p-Pi5IQtu7SIHH.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19986866
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19986866-notdog-the-icon-pack-that-is-not-a-hot-dog.mp3
-  importHash: 8bfc04a7b1000be1
+  importHash: 3017665009f54aae
 ---
 What do a scene from _Silicon Valley_, a typeface shaped like sausages, and a bottle of mustard have in common? They're all part of the origin story of Notdog, one of Font Awesome's small-batch Pro+ icon packs. It's glossy, it's gooey, and it is very much not a hot dog.
 

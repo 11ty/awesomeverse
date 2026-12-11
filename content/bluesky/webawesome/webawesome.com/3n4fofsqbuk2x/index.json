@@ -1,0 +1,21 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:uocu7waljw6y5e474k26n7ve/app.bsky.feed.post/3n4fogqngrk2x",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/webawesome.com/post/3n4fogqngrk2x",
+			"author": {
+				"name": "Web Awesome",
+				"url": "https://bsky.app/profile/webawesome.com",
+				"avatarUrl": "bafkreifmutcbbb4zymyndqeiv2itp-mpEBSdL0x2Ga.webp"
+			},
+			"date": "2026-12-11T15:10:58.103Z",
+			"content": "<p>Read the recolor liner notes and docs at <a href=\"https://webawesome.com/docs/components/ambiance#recoloring-components\">webawesome.com/docs/compone...</a>.</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"comments": 1,
+		"via": "bluesky"
+	}
+}

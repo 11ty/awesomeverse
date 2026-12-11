@@ -6,11 +6,11 @@ authors:
 date: 2025-07-24T16:00:00.000Z
 metadata:
   media:
-    featuredImage: artworks_large-WpYd48KGuGo5.jpg
+    featuredImage: pdpyiwa44az7ncfhagzf00riqpd2-mn4QND609VEw.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17171892
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17171892-behind-the-icon-cowbell-circle-plus.mp3
-  importHash: f644c427175d71b7
+  importHash: bd4e8f14e2be7e5d
 ---
 **💥 A Podcast Awesome Deep Cut**
 

@@ -6,11 +6,11 @@ authors:
 date: 2026-12-03T15:00:00.000Z
 metadata:
   media:
-    featuredImage: artworks_large-WpYd48KGuGo5.jpg
+    featuredImage: kfqetsruomeprnlomxxlecvxfiie-nE4bj563NyNx.jpeg
   uuid: 11ty/import::rss::Buzzsprout-20216646
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/20216646-whiteboard-we-hand-traced-an-entire-icon-pack-here-s-what-broke.mp3
-  importHash: bde42c826659c850
+  importHash: a21f4b2774569b82
 ---
 Drawing an icon pack perfectly would seem like a big win, right? Well, from Jory's experience, creating a hand-drawn icon pack meant having to go back and add "wobble" by hand.
 

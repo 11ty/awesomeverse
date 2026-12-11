@@ -11,8 +11,6 @@ metadata:
   name: '@11ty/eleventy-dev-server'
   version: 3.0.0-alpha.17
   prerelease: true
-  distTags:
-    - canary
   license: MIT
   repository: https://github.com/11ty/dev-server
   tags:
@@ -22,7 +20,7 @@ metadata:
   uuid: 11ty/import::npm::@11ty/eleventy-dev-server::3.0.0-alpha.17
   type: npm
   url: https://www.npmjs.com/package/@11ty/eleventy-dev-server/v/3.0.0-alpha.17
-  importHash: dcca56ce66900609
+  importHash: 78a40c5e7fd077cd
 tags:
   - eleventy
   - server

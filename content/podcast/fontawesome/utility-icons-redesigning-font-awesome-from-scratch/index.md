@@ -6,11 +6,11 @@ authors:
 date: 2026-11-19T15:00:00.000Z
 metadata:
   media:
-    featuredImage: artworks_large-WpYd48KGuGo5.jpg
+    featuredImage: ifr1m9tibsbi782cq5kz0flkbx4t-ABEZ6YScsexB.jpeg
   uuid: 11ty/import::rss::Buzzsprout-20135826
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/20135826-utility-icons-redesigning-font-awesome-from-scratch.mp3
-  importHash: 4f43fdfa93c8c835
+  importHash: 2746845b4056107f
 ---
 What would you change if you could start over? (We’re talking about icons btw, not life. That’s a different podcast.) Jory Raphael has spent years designing Font Awesome. He sat down with a blank 16px grid, everything he’s learned since, and one question: if we built Font Awesome today, what choices would we make?
 
