@@ -12,9 +12,12 @@ metadata:
   version: 0.3.0
   license: MIT
   repository: https://github.com/11ty/package-bundler
+  deprecated: >-
+    Internals-only; consolidated into https://github.com/11ty/buildawesome. No
+    longer maintained.
   uuid: 11ty/import::npm::@11ty/package-bundler::0.3.0
   type: npm
   url: https://www.npmjs.com/package/@11ty/package-bundler/v/0.3.0
-  importHash: 8c0567f6639f2253
+  importHash: f6bfd94050a283a5
 ---
 

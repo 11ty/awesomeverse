@@ -7,7 +7,7 @@ metadata:
   uuid: 11ty/import::atom::https://blog.fontawesome.com/grid-to-glyph-icon-design-process/
   type: atom
   url: https://blog.fontawesome.com/grid-to-glyph-icon-design-process/
-  importHash: 50bc3873479ef91b
+  importHash: 2d4eacb48cf26a12
 ---
 The code is more what you’d call guidelines than actual rules.
 
@@ -17,7 +17,7 @@ So we fixed that, and captured the process in a new video. Just for you. Ta-da!
 
 Say hello to **Grid to Glyph**, a new video series where Font Awesome designers open up their design files and show you how the <s>sausage</s> icon actually gets made. In the first episode, designer Noah Jacobus starts with a blank 20×20 canvas in Figma, builds a brand-new ladder icon, and carries it across every style in our Classic and Sharp families.
 
-\[YouTube embed\]
+<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="720" height="405" src="https://www.youtube.com/embed/M0Hk0zNoD0Y?version=3&amp;rel=1&amp;showsearch=0&amp;showinfo=1&amp;iv_load_policy=1&amp;fs=1&amp;hl=en-US&amp;autohide=2&amp;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 
 It’s about 20 minutes, and well worth a peek. But if you want a preview of what you’ll pick up, here are a few of our favorite lessons.
 
