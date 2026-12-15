@@ -5,11 +5,11 @@ authors:
 date: 2026-06-16T21:00:00.000Z
 metadata:
   media:
-    featuredImage: g8e3yl4m6drhjxgaiy6l4sjpjjkg-ARx9pWs3fK4t.jpeg
+    featuredImage: 57nf8q4tdykd8lclb6eeh8hjgolt-QL3U2qmeH4o5.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18947870
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18947870-laura-bohill-a-dream-project-a-design-crisis-and-the-chisel-icon-pack.mp3
-  importHash: 8dfb1b35b0abf387
+  importHash: bdde99fdcccdc15d
 ---
 **Episode Summary**
 

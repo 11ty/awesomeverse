@@ -5,11 +5,11 @@ authors:
 date: 2025-09-25T17:00:00.000Z
 metadata:
   media:
-    featuredImage: n08zvpr4zuqk6nn1x583dh7m1tgu-iWau6RUV1wly.jpeg
+    featuredImage: r3fp2o25r4fyx15lpchy231av7st-4loZic6BgD3U.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17594774
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17594774-clippy-cult-the-paperclip-that-wouldn-t-quit.mp3
-  importHash: 7b83060af9b8f679
+  importHash: cba08ae3218348cb
 ---
 **Inside the UX lessons, internet lore, and surprising comeback of Clippy**
 

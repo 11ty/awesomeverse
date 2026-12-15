@@ -6,11 +6,11 @@ authors:
 date: 2025-01-21T16:00:00.000Z
 metadata:
   media:
-    featuredImage: ehh52diqy4z42y9q0h8ckkgvxw8s-Z702o6ahiiff.jpeg
+    featuredImage: 8ne5ybnt5l11b26vlmps51c4m1dm-tIQRjgiTAFsr.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16457012
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16457012-2024-wrap-up-growth-legends-and-a-kitty-cat-saga.mp3
-  importHash: 0cb7f979b83bba73
+  importHash: 087a1996f337beff
 ---
 It’s that time of year again! In this episode of _Podcast Awesome_, we’re reflecting on all the things that went down at Font Awesome in 2024. From expanding the Awesomeverse with Web Awesome and Eleventy to major product updates like the full release of Duotone Icons and shiny new branding, we cover it all.
 

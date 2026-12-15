@@ -5,11 +5,11 @@ authors:
 date: 2025-10-30T20:00:00.000Z
 metadata:
   media:
-    featuredImage: uux1hxzqn7xec0i9qphwqjaxe7hj-pLV1h98n2c0r.jpeg
+    featuredImage: 08jb7evuxrltowds10yvamb5snya-27UpWJcn4NjF.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18107447
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18107447-living-the-dream-dan-cederholm-s-creative-journey-part-2-podcast-awesome.mp3
-  importHash: 8fa63e3a631a1023
+  importHash: 1b2341d7567987e5
 ---
 🧠 What do LEGO logos, hand-puppet dreams, citrus gadgets, and naming things "Turbo" have in common? They're all part of Dan Cederholm’s design universe — and part of this wide-ranging, joy-filled second half of our conversation.  
   

@@ -7,11 +7,11 @@ authors:
 date: 2026-09-22T16:00:00.000Z
 metadata:
   media:
-    featuredImage: 7jwkz6sw06prr2zxbennk894s52m-zchAkZFWRcOx.jpeg
+    featuredImage: 4tbredpuqj7sdba2fyxbj134dram-1Figp6o4KnAo.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19845860
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19845860-the-cdn-experiment-that-converted-one-person-and-what-it-taught-us-about-failing-well.mp3
-  importHash: 1f6c51be47cafbf3
+  importHash: 8763aa51c38b57a8
 ---
 Would you take a shot at something you cared about if your odds of success were 1.4%? Font Awesome founders Dave Gandy and Travis Chase did exactly that when they applied to Y Combinator back in 2014. And in the years since, Font Awesome has racked up plenty of failures right alongside the wins. 'Cos that's just what happens when you're building something awesome.
 

@@ -8,11 +8,11 @@ authors:
 date: 2025-09-17T16:00:00.000Z
 metadata:
   media:
-    featuredImage: ab95mcb6x9tm1yihjs74ji6gp1rg-oSgkOJeW42Wt.jpeg
+    featuredImage: whoqto9r7qqf3gef8j17pnru4p4c-NGOedB6Z2aVK.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17732733
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17732733-rage-coding-headless-web-components-and-the-future-of-dx-with-burton-smith.mp3
-  importHash: 3a84ac1f9d2cb4e5
+  importHash: 2cdaf82304484413
 ---
 Have you ever rage-coded your way into building a developer tool that actually fixes things? Burton Smith has. And we’re here for it.
 

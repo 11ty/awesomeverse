@@ -5,11 +5,11 @@ authors:
 date: 2026-03-24T16:00:00.000Z
 metadata:
   media:
-    featuredImage: wt6ypa85vliq1jpaho4likvbg03h-jFtv26znrQj1.jpeg
+    featuredImage: lp6vj8a01720j7v3ogmax3sy8ynf-7nTuxBUMtU16.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18882462
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18882462-new-font-awesome-features-png-downloads-color-picker-and-user-blender.mp3
-  importHash: 28514d005f29483e
+  importHash: 37e850db890461c3
 ---
 In this episode of Podcast Awesome, Matt sits down with Ed and Francis to talk through three newly shipped Font Awesome features that are small, practical, and just the right amount of fun. They dig into **individual PNG downloads**, a new **global color picker** for previewing icons in brand colors, and the wonderfully playful **User Blender**, which lets you mix and match heads, bodies, and styles to create custom user icons for your kit.
 

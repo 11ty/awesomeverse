@@ -8,11 +8,11 @@ authors:
 date: 2025-11-04T19:00:00.000Z
 metadata:
   media:
-    featuredImage: qouv830teypwvs9pfi1unmiee6qp-CWa8SD0TV1ax.jpeg
+    featuredImage: lsg6vjyiq8rqydz512wu7s81mk57-L57iXvkUQYwW.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17601774
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17601774-wordpress-just-got-awesome-again-font-awesome-plugin-v5-deep-dive-with-mike-wilkerson.mp3
-  importHash: 8449c3d24a6108d7
+  importHash: af7940275508252f
 ---
 **Episode Summary:**
 

@@ -6,11 +6,11 @@ authors:
 date: 2026-08-25T14:00:00.000Z
 metadata:
   media:
-    featuredImage: yre0sqjbgputyefz47gjhhpwtvij-ia74TPypFBIg.jpeg
+    featuredImage: afk87ao060sqe2qnwxh1dbvmmfp6-vhI54tWOb38x.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19660934
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19660934-icon-wizard-2-0-build-any-icon-you-can-imagine.mp3
-  importHash: 119fe5efac499b8c
+  importHash: 19e8f6d08538b385
 ---
 Font Awesome's Icon Wizard just got a serious upgrade, and it's now powerful enough to make genuinely great icons (or, per Mike's own admission, genuinely terrible ones, if that's more your speed).
 

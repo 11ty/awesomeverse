@@ -6,11 +6,11 @@ authors:
 date: 2025-03-28T15:00:00.000Z
 metadata:
   media:
-    featuredImage: pdfh77iqxjwy9gu9365yaerl09qi-9P8E1XqkUZYY.jpeg
+    featuredImage: 9p70ewqr5h1b7j3j5evpdosnbpm1-lgfPx21K7OxF.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16860767
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16860767-podcast-awesome-nerd-show-tell-with-isaac-chase.mp3
-  importHash: 15c7ce049e594bbc
+  importHash: 590190b0994304aa
 ---
 🎬 Summary
 

@@ -6,11 +6,11 @@ authors:
 date: 2025-05-13T14:00:00.000Z
 metadata:
   media:
-    featuredImage: l5veol9njbgejn0ynrbw5p2vf1pm-hJ6746O60lhW.jpeg
+    featuredImage: gh580r2h0afrt8nca50z2ng369de-TmbeCCSxSWiH.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17104872
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17104872-nerd-show-and-tell-meet-travis-chase.mp3
-  importHash: b631bcde9ccdeede
+  importHash: 70bc1ee98cfa878d
 ---
 In this very special episode of _The Nerd Show and Tell_, we finally cornered the elusive co-founder of Font Awesome — Travis Chase! 🧢✨ From dialing into the web back in the modem days, to co-founding a company that powers millions of websites, Travis shares his unique journey from almost-accountant to accidental icon-company-boss. Or something. You’ll hear tales of telephony code, Star Wars devotion, and how building a company that _doesn’t burn people out_ might be the most radical idea of all.
 

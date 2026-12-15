@@ -5,11 +5,11 @@ authors:
 date: 2025-02-26T22:00:00.000Z
 metadata:
   media:
-    featuredImage: xlzh9klcnt9o99wdipug6ssln6fr-LrlsV25Tvt3Q.jpeg
+    featuredImage: a9hus9h7ia44o17k6747hin7k2x2-G7GmfbXk7NwP.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16692493
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16692493-what-the-heck-is-a-design-engineer-with-dave-darnes.mp3
-  importHash: fab6b428ad64d7cf
+  importHash: 1d7c7e9a7bf63dbb
 ---
 Design engineer. UX engineer. Front-end dev with opinions. What does it all mean?! In this episode, we sit down with **Dave Darnes** to untangle the ever-evolving world of design and development (**And Dave is our first non-Font Awesomer on the pod!)**. We talk about why job titles keep getting weirder, whether "engineer" is a fair title for folks who work on the web, and how design systems can bridge the gap between teams. Plus, we explore the future of the role — will tools like **Figma and AI** replace design engineers, or will the internet always need humans who can _actually_ build things?
 

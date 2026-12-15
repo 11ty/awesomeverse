@@ -6,11 +6,11 @@ authors:
 date: 2026-07-14T14:00:00.000Z
 metadata:
   media:
-    featuredImage: hxlh2o99j3ujmah3pfoj8e5tenlv-NgqchEpfQDuA.jpeg
+    featuredImage: jx8fwf6dsy11y9pxvjmqmtxd67wz-CVeWdwunMai5.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19487560
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19487560-josh-williams-on-icon-design-ai-and-knowing-when-to-stop-pt-2.mp3
-  importHash: b94f2de18ba87cf9
+  importHash: 0d8bc2ff4c439e7d
 ---
 What if software had a final season? Josh Williams is back for round two, and this conversation goes places the first one didn't. We get into designing as a generalist instead of a specialist, why some of the best products (RIP Gowalla, RIP Path) might have worked better as limited series instead of forever-apps, and what it actually feels like to use AI tools day to day — not the hot-take version, the real one, where the hardest part isn't the tech, it's knowing when to stop adding features.
 

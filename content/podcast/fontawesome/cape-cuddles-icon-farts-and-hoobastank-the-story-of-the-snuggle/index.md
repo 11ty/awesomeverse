@@ -5,11 +5,11 @@ authors:
 date: 2026-10-07T15:00:00.000Z
 metadata:
   media:
-    featuredImage: wa97ghfrg1qmjblo71fh18econ9p-HIBu0Vpg8Zkj.jpeg
+    featuredImage: 3q0adlnsxf1fzzsi6qhhqowlx61u-EnxBrZU7zUJC.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19924901
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19924901-cape-cuddles-icon-farts-and-hoobastank-the-story-of-the-snuggle.mp3
-  importHash: 99b46c3f7b838d4b
+  importHash: 137556915dbe5964
 ---
 Every company has a name for the week everybody flies in. The offsite. The summit. The all-hands. At Font Awesome, it's called the Snuggle. For real.
 

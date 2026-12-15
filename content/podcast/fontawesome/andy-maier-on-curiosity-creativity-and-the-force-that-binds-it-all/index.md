@@ -5,11 +5,11 @@ authors:
 date: 2025-11-25T19:00:00.000Z
 metadata:
   media:
-    featuredImage: b4x6qr1a8hs6s0dqtimeq39ehn3m-uJLURT1XAjjs.jpeg
+    featuredImage: 4uexgn4l1kw4lb3fwgnn02v5myrv-SEAxfgCsJxwk.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18253336
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18253336-andy-maier-on-curiosity-creativity-and-the-force-that-binds-it-all.mp3
-  importHash: 2af6e69bd9a6321a
+  importHash: 3d0f7196eb425caf
 ---
 🎬 What do Star Wars, oil painting, and storytelling have in common?  
    

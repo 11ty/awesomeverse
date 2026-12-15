@@ -6,11 +6,11 @@ authors:
 date: 2026-05-12T18:00:00.000Z
 metadata:
   media:
-    featuredImage: nvrhepcombl7bmb0j39dyk0l87w5-EnoFtwTUZvqZ.jpeg
+    featuredImage: s01z9yk80s7r2mfn1kkw3zp4eqtd-VL9AP6EzokcX.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19165534
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19165534-website-color-theming-made-easy-look-awesome-demo.mp3
-  importHash: 46026482415285cb
+  importHash: 0f3804702a8919a9
 ---
 **Look Awesome: Solving Color Once and for All**
 

@@ -5,11 +5,11 @@ authors:
 date: 2025-10-14T23:00:00.000Z
 metadata:
   media:
-    featuredImage: qul16nhqh13vgxgn9k5i3h1t4a74-gfoxqrpj5MGm.jpeg
+    featuredImage: b4tgkeifx779ga8fykg2d5nx13pz-w9v9Y6JLWCzI.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18013115
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18013115-living-the-dream-dan-cederholm-s-creative-journey-part-1.mp3
-  importHash: 495b20c0dd0de223
+  importHash: 236ac085758d58d6
 ---
 **Summary**
 

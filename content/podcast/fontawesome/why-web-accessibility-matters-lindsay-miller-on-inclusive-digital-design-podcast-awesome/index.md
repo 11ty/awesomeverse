@@ -8,11 +8,11 @@ authors:
 date: 2025-04-15T21:00:00.000Z
 metadata:
   media:
-    featuredImage: c0y2lmskxujq7kpxif8rp4rtxlnk-yUxQRIIJRFyx.jpeg
+    featuredImage: ueisjcrqb0abgtyhhtmzbst10bxa-PnGtlxtGOtn2.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16865597
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16865597-why-web-accessibility-matters-lindsay-miller-on-inclusive-digital-design-podcast-awesome.mp3
-  importHash: 878f6f9795fa6a5d
+  importHash: c2107e508b7d3456
 ---
 Learn why accessible web design matters for everyone — not just users with disabilities. Lindsay Miller joins Podcast Awesome to discuss WCAG, ADA, design best practices, and tools for accessible development.
 

@@ -6,11 +6,11 @@ authors:
 date: 2025-02-18T15:00:00.000Z
 metadata:
   media:
-    featuredImage: 7czu3ic66gax7lo5goyvpy6p14w4-SMimTyVMJ8cO.jpeg
+    featuredImage: v6b1a2cjc2m4mwsmw08z6rf48esq-GmGsV3ijJ6Sb.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16479749
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16479749-dave-gandy-on-why-boring-is-best-in-engineering.mp3
-  importHash: 1b3537d5c446bb94
+  importHash: 0c8f3106b95b6ca4
 ---
 In this episode, Dave and Matt explore First LEGO League, where kids as young as third grade tackle robotics and engineering challenges. As a coach, Dave shares how he guides his team to embrace the golden rule of engineering: Keep it simple, keep it sturdy.
 

@@ -5,11 +5,11 @@ authors:
 date: 2026-05-05T18:00:00.000Z
 metadata:
   media:
-    featuredImage: kjcqsrmg4gq4i7fl4y46ryq1c9o5-Q98SHLr06q8e.jpeg
+    featuredImage: cmkog1uqzepvhwsiu4b1w7pyjyea-ooPvI6HUrJHV.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19099835
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19099835-build-week-what-we-made-with-ai-part-2-with-dave-travis.mp3
-  importHash: c396d76099e9218d
+  importHash: 9edca550d5d9b59c
 ---
 AI makes it easier to build almost anything. So why does that make the job harder?
 

@@ -6,11 +6,11 @@ authors:
 date: 2026-07-30T14:00:00.000Z
 metadata:
   media:
-    featuredImage: ktrd6w5n7jh1v2irztoaigl15xlp-S4qaIgA0cZRo.jpeg
+    featuredImage: uw62917ztv7dwerlw04sdwdbb3su-uaGgbGoeg5QL.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19564896
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19564896-the-404-error-code-has-a-secret-origin-story.mp3
-  importHash: 0218d6d1569499b6
+  importHash: f64240e5ad5d4e22
 ---
 Picture this serious, sterile scene: scientists in lab coats, pocket protectors, carrying clipboards, and nobody’s making eye contact. Nobody would guess that this backdrop would produce some of the best internet lore.
 

@@ -6,11 +6,11 @@ authors:
 date: 2026-08-11T13:00:00.000Z
 metadata:
   media:
-    featuredImage: 6szpk7myeb5sauoaqfukkhtow8mi-ZOqkBUaWaggg.jpeg
+    featuredImage: 20piv0zu4oiv4w0ci3kx8mcgm967-VmlrVhoq0DrE.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19626534
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19626534-beach-ball-of-death-the-ghost-of-a-10k-failed-computer.mp3
-  importHash: bc7638286e9fad84
+  importHash: 6865669c06a9be18
 ---
 You've seen it a thousand times: you're two minutes late for a video conference call, you throw on a shirt with buttons (It's okay that you're still wearing jammie pants. Don't worry, nobody can see), and right when you need your computer most, that colorful spinning ball shows up to ruin your day. It's called a lot of things, but most of us just call it a curse word.
 

@@ -5,11 +5,11 @@ authors:
 date: 2026-02-19T22:00:00.000Z
 metadata:
   media:
-    featuredImage: j1zty4ai0jzsrzrmxrn5il4fzp90-kDW4U40vX3rf.jpeg
+    featuredImage: q5zs8afiwkmr3zscuwkeuw2hlsnu-0qIhFn5gb0Mh.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18714864
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18714864-vic-bell-on-designing-graphite-hand-drawn-icons-for-font-awesome.mp3
-  importHash: 77a762e7e14790b3
+  importHash: daa3c95fcb65e499
 ---
 In this episode, Matt and Jory sit down with UK-based icon designer + illustrator Vic Bell to talk about the brand-new Font Awesome icon pack, Graphite — a loose, hand-drawn set that brings texture, depth, and a whole lot of human personality to iconography.
 

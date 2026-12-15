@@ -5,11 +5,11 @@ authors:
 date: 2025-05-29T22:00:00.000Z
 metadata:
   media:
-    featuredImage: v9gzdmpwex3t65kvfvguzj153ucr-31E6c0dubUFV.jpeg
+    featuredImage: l0azg3prfsm6vga7867hadcrnmpn-vhCrTXZf7gl3.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17236911
   type: rss
   url: https://www.podcastawesome.com/accessibility-icon-story
-  importHash: b8d8abbf67f8405e
+  importHash: 3ff5d856d7555af4
 ---
 **Design meets activism. Philosophy meets iconography. Wheelchairs meet graffiti.**
 

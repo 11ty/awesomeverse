@@ -6,11 +6,11 @@ authors:
 date: 2026-01-22T15:00:00.000Z
 metadata:
   media:
-    featuredImage: ld40a0eap2ubsm8p2mjyh9fbcnjp-fKNLx8nKrubA.jpeg
+    featuredImage: pt4hjrhso1fh4bybhkld59hv3end-qQkm8U52WqcT.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18543073
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18543073-2025-awesomeverse-recap-with-matt-and-jory.mp3
-  importHash: b2171edd236fc8f1
+  importHash: 11b50b5fac2936a2
 ---
 Happy New Year from the Awesomeverse! In this episode, Matt and Jory kick off 2026 by recapping all the wild, weird, and wonderful things that happened across Font Awesome and Web Awesome in 2025. From the launch of FA7 and small-batch icon packs to a possum puppet mascot (yes, really), they reflect on the big (and small batch) wins, behind-the-scenes hilarity, and creative experiments that made the year unforgettable. Oh, and if you're wondering what it's like to direct a hot dog-eating scene at a Kickstarter video shoot? We’ve got that covered too.
 

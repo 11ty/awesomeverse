@@ -5,11 +5,11 @@ authors:
 date: 2025-11-13T17:00:00.000Z
 metadata:
   media:
-    featuredImage: tok8tpehaew9iobwbbiha5n0a7tb-J4BvMPA1cUeY.jpeg
+    featuredImage: 8nc7lxxp38r34stjpw8inqvvmbq2-KcGQpH2fEb98.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18179381
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18179381-web-awesome-has-landed-here-s-how-to-stop-starting-from-scratch.mp3
-  importHash: 7f6ae2aae7a87b47
+  importHash: 8861ef17e2b70536
 ---
 **Episode Summary  
 **  

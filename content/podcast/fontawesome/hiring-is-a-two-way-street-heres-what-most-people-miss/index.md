@@ -5,11 +5,11 @@ authors:
 date: 2026-04-07T19:00:00.000Z
 metadata:
   media:
-    featuredImage: 3k7u2kxs4ai64fiacupzhjap8w8s-WoCjPtzMso5h.jpeg
+    featuredImage: t3m71ypitte8nwbu8y39kag4wz71-Dg3AhzKR1GUE.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18954751
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18954751-hiring-is-a-two-way-street-here-s-what-most-people-miss.mp3
-  importHash: 9d6fdb1815c9452f
+  importHash: 4bda5564bf0b2b2a
 ---
 Job interviews aren’t just about proving you’re a fit — they’re about figuring out whether the company deserves you, too. 👀  
   

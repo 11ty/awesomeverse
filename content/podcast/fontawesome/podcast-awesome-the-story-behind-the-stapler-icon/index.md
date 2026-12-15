@@ -5,11 +5,11 @@ authors:
 date: 2025-08-19T14:00:00.000Z
 metadata:
   media:
-    featuredImage: 313vexm7cihtwdi9ylgqdybgi4hx-yrgzTQtGQcj6.jpeg
+    featuredImage: ii6bq1kd5xqobamh43n7d8j4fdq6-eydmgWBV27Cf.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17590970
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17590970-podcast-awesome-the-story-behind-the-stapler-icon.mp3
-  importHash: a415d30a4d5badca
+  importHash: 2f6ecfc9c471b0fd
 ---
 🔴 “Excuse me … I believe you have my stapler?”
 

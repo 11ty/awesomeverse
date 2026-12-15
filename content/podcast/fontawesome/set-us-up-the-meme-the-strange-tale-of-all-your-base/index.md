@@ -5,11 +5,11 @@ authors:
 date: 2025-06-25T18:00:00.000Z
 metadata:
   media:
-    featuredImage: sapkj9528y30u1ri0e62s99hhbfr-ATa2UyIKBDKS.jpeg
+    featuredImage: qzb0g51jdmjw6mbp7zgcq50mjai1-by7X9PcnMy8Q.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17087901
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17087901-set-us-up-the-meme-the-strange-tale-of-all-your-base.mp3
-  importHash: dd6df6bb5ad0e2bd
+  importHash: 685f45642434f1a4
 ---
 **Where did the “All Your Base Are Belong to Us” meme come from — and why did it break the early internet?**
 

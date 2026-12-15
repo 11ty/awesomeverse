@@ -5,11 +5,11 @@ authors:
 date: 2025-12-09T18:00:00.000Z
 metadata:
   media:
-    featuredImage: krar1z6ng8dnmlexf1inwztd554f-QbYSnpK7q049.jpeg
+    featuredImage: e6t1iadkds3ux3nfkbfb25u7dtnq-58ECL7fUexXl.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18325876
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18325876-inclusive-nerdery-the-secret-sauce-of-great-teams-podcast-awesome.mp3
-  importHash: 546022d51ffe11e9
+  importHash: b0163b4d6ba338c9
 ---
 What is nerdery, really? 🤓 In this episode of Podcast Awesome, we dig into the heart of Font Awesome’s culture — inclusive nerdery. It's not about lone geniuses or command line gatekeepers. It’s about heart, curiosity, humility, and building awesome things with other people. 💛  
   

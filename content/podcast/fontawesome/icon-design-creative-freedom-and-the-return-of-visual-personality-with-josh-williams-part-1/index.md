@@ -7,11 +7,11 @@ authors:
 date: 2026-06-30T14:00:00.000Z
 metadata:
   media:
-    featuredImage: cqck7grsv6saqb8v88u0xgxet7pb-wjeFh968Otq5.jpeg
+    featuredImage: lo34bt08ej1rnhzfl5s5nnp6kxtx-NjzhJRZhgAZD.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19424515
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19424515-icon-design-creative-freedom-and-the-return-of-visual-personality-with-josh-williams-part-1.mp3
-  importHash: e082186ec55baadd
+  importHash: 9b74d5e40b6ca277
 ---
 Josh Williams has been designing icons since before it was a “real” job.  
   

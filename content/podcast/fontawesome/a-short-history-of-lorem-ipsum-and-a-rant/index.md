@@ -6,11 +6,11 @@ authors:
 date: 2025-06-10T19:00:00.000Z
 metadata:
   media:
-    featuredImage: ue58quc2f6zzfu0tg3d741f7kxpo-c0YFxfbVAbIU.jpeg
+    featuredImage: h6fbuwqlhqf2qxexjodfg2272duu-yBjAMrJpLi6x.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17154882
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17154882-a-short-history-of-lorem-ipsum-and-a-rant.mp3
-  importHash: 77ee512d2d4cf480
+  importHash: b2071af5b37425d9
 ---
 **“Layouts are sexy but, you know, words still matter.”**  
  

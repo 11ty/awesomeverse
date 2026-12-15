@@ -5,11 +5,11 @@ authors:
 date: 2025-03-13T17:00:00.000Z
 metadata:
   media:
-    featuredImage: blobcawuz07zbchf7h1u4d9eh2ox-WM7gL2dtoHZe.jpeg
+    featuredImage: 27stkgcp5hk1gdwv2joo5lxjrqge-gMDJ2LXUwpo4.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16782230
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16782230-why-design-is-hard-and-how-collaboration-changes-everything-with-bryan-zug.mp3
-  importHash: fc9a9ee73e40cec2
+  importHash: 8b9414812a6e0944
 ---
 **Episode Summary**
 

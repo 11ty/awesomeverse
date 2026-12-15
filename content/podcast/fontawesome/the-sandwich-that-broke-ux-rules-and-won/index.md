@@ -6,11 +6,11 @@ authors:
 date: 2026-09-10T14:00:00.000Z
 metadata:
   media:
-    featuredImage: 8wbg1b2i41x749ecoq3yk4idea6e-Sg56YjAAUwsl.jpeg
+    featuredImage: gjn6jh0vkxldewys6ge8ja106twx-sh7HHEtHxVFV.jpeg
   uuid: 11ty/import::rss::Buzzsprout-19714222
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/19714222-the-sandwich-that-broke-ux-rules-and-won.mp3
-  importHash: ea0f944ae1a0fbfa
+  importHash: 31dc94f6020af3bf
 ---
 Pretty much every website has one, you know, those three little lines, usually tucked in a corner, hiding a whole menu behind them. It's become what's known as the hamburger icon. And if you've ever visited fontawesome.com, you may have noticed ours isn't three lines. It's an actual burger, sesame seed bun and all.
 

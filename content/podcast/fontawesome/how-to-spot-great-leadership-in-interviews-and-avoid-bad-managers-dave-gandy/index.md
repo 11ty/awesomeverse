@@ -8,11 +8,11 @@ authors:
 date: 2026-05-26T14:00:00.000Z
 metadata:
   media:
-    featuredImage: tk829m81waulqqbmylsuhllvpwei-mdCcEN0twc7C.jpeg
+    featuredImage: 14lqxnyff9ntd1et34jrqok9mnou-g6YgzLmf0FPt.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18758254
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18758254-how-to-spot-great-leadership-in-interviews-and-avoid-bad-managers-dave-gandy.mp3
-  importHash: 1ca770bbaabcf470
+  importHash: 2cfed0d4c741ed93
 ---
 In this episode of Podcast Awesome, Matt  sits down with Font Awesome founder Dave Gandy to unpack what it really means to be a great employee _and_ a great manager — without the “rockstar ninja unicorn” nonsense, micromanaging, or performative perks. Dave reframes the idea of a “lifestyle business” as a badge of honor (not a slight), explains why leadership matters more than the role you’re hired for, and shares practical ways to spot healthy management during interviews — plus what autonomy should actually look like inside a team that trusts each other.
 

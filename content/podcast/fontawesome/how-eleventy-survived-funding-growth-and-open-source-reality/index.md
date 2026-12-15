@@ -5,11 +5,11 @@ authors:
 date: 2026-02-03T15:00:00.000Z
 metadata:
   media:
-    featuredImage: ctye0s6lngw8gjzh9o7nynauq9vc-AaBD95lJUf4N.jpeg
+    featuredImage: cj50vn18kcn44l3fsgaj38yu4cbv-SDL1bvinFWFV.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18615318
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18615318-how-eleventy-survived-funding-growth-and-open-source-reality.mp3
-  importHash: 416f9033a1d555cb
+  importHash: 114ff3f69dbeb8b5
 ---
 Eleventy started as a side project. Now it’s a critical infrastructure for thousands of websites.  
   

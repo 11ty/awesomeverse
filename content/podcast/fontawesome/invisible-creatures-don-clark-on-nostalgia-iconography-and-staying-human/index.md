@@ -5,11 +5,11 @@ authors:
 date: 2025-07-29T19:00:00.000Z
 metadata:
   media:
-    featuredImage: 982yspokiuczyhv61ai1rhyczcxj-Bfx00yruU3Et.jpeg
+    featuredImage: qc2mrveg8q6hi9yj9a0vvfwr9toa-MSCHPVNMp1ct.jpeg
   uuid: 11ty/import::rss::Buzzsprout-17393245
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/17393245-invisible-creature-s-don-clark-on-nostalgia-iconography-and-staying-human.mp3
-  importHash: b687377dc7f7cc9d
+  importHash: 504a92f93217c342
 ---
 **Designing Joy: Don Clark of Invisible Creature on Creativity, Collectibles & Culture**
 

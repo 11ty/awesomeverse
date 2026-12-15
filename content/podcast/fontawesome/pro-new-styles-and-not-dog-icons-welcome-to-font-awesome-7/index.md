@@ -5,11 +5,11 @@ authors:
 date: 2025-04-08T14:00:00.000Z
 metadata:
   media:
-    featuredImage: lmt3lkvxahwargahrmgpvdxaj407-bAX99UPOVk8t.jpeg
+    featuredImage: 5fltinwmjf74ze1hxw7bvwkvvuin-tQu7g4VCNbnr.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16706688
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16706688-pro-new-styles-not-dog-icons-welcome-to-font-awesome-7.mp3
-  importHash: 1c1220988770a685
+  importHash: 16409f25e20b93bc
 ---
 **Font Awesome 7 Here We Come!** 
 

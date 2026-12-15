@@ -5,11 +5,11 @@ authors:
 date: 2026-03-09T17:00:00.000Z
 metadata:
   media:
-    featuredImage: g53olct5u6fxnu6ckrxs6akgq356-RWgGorxIvxxs.jpeg
+    featuredImage: kwathr664uwcnennl7yakbujq56c-oskuQnAuthfT.jpeg
   uuid: 11ty/import::rss::Buzzsprout-18785266
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/18785266-eleventy-is-rebranding-to-build-awesome-what-changes-and-what-doesn-t.mp3
-  importHash: bbc3fa64c3cf6d50
+  importHash: d5cea639e82d346a
 ---
 Eleventy is becoming **Build Awesome** — and Zach Leatherman is here to explain what that actually means.
 

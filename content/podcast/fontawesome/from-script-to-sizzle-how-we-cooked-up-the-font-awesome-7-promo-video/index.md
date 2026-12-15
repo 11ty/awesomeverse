@@ -6,11 +6,11 @@ authors:
 date: 2025-04-24T14:00:00.000Z
 metadata:
   media:
-    featuredImage: 8lz1gbzq06y5ln6z11jer6puvq8x-XBsAYR47JDJu.jpeg
+    featuredImage: 2vlxyixt8lqr6cux1x8rjwxk8wit-OAiQJJLjUnPM.jpeg
   uuid: 11ty/import::rss::Buzzsprout-16584258
   type: rss
   url: https://www.buzzsprout.com/2092855/episodes/16584258-from-script-to-sizzle-how-we-cooked-up-the-font-awesome-7-promo-video.mp3
-  importHash: a054ea785a191612
+  importHash: 1e82d0ee5c6b4bb2
 ---
 **Summary**
 
