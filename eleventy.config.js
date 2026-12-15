@@ -5,6 +5,7 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import eleventySvelte from "@11ty/eleventy-plugin-svelte";
 import fontAwesomePlugin from "@11ty/font-awesome";
+import { dateTimeFormat, longDateFormat, monthYearFormat } from "./content/_includes/formatters.js";
 import { getComments, getCounts, resolveAssetUrl } from "./content/_includes/replies.js";
 import { brands, getBrand } from "./content/_includes/sources.js";
 
@@ -227,20 +228,9 @@ export default function(eleventyConfig) {
 	eleventyConfig.setServerOptions({ port: 8347 });
 	eleventyConfig.addGlobalData("buildTime", () => new Date());
 	eleventyConfig.addFilter("renderAuthors", renderAuthors);
-	eleventyConfig.addFilter("readableDate", date => date.toLocaleString("en-US", {
-		dateStyle: "medium",
-		timeStyle: "short",
-		timeZone: "UTC",
-	}) + " UTC");
-	eleventyConfig.addFilter("shortDate", date => date.toLocaleString("en-US", {
-		month: "short",
-		year: "numeric",
-		timeZone: "UTC",
-	}));
-	eleventyConfig.addFilter("friendlyDate", date => date.toLocaleString("en-US", {
-		dateStyle: "long",
-		timeZone: "UTC",
-	}));
+	eleventyConfig.addFilter("readableDate", date => dateTimeFormat.format(date) + " UTC");
+	eleventyConfig.addFilter("shortDate", date => monthYearFormat.format(date));
+	eleventyConfig.addFilter("friendlyDate", date => longDateFormat.format(date));
 	// Reply time relative to the post, e.g. “5 min later”
 	eleventyConfig.addFilter("timeAfter", (date, start) => {
 		let minutes = Math.floor((date - start) / 60000);
@@ -258,7 +248,7 @@ export default function(eleventyConfig) {
 		if(days < 30) {
 			return `${days} ${days === 1 ? "day" : "days"} later`;
 		}
-		return date.toLocaleString("en-US", { dateStyle: "long", timeZone: "UTC" });
+		return longDateFormat.format(date);
 	});
 
 	eleventyConfig.on("eleventy.after", async ({ directories }) => {
