@@ -12,8 +12,6 @@ date: 2026-07-29T22:14:44.480Z
 metadata:
   name: '@11ty/gray-matter'
   version: 3.0.0
-  distTags:
-    - latest
   license: MIT
   repository: https://github.com/11ty/gray-matter
   tags:
@@ -48,7 +46,7 @@ metadata:
   uuid: 11ty/import::npm::@11ty/gray-matter::3.0.0
   type: npm
   url: https://www.npmjs.com/package/@11ty/gray-matter/v/3.0.0
-  importHash: 014f0f48c663f2c4
+  importHash: 9cfc2b275b7cc6ae
 tags:
   - assemble
   - data

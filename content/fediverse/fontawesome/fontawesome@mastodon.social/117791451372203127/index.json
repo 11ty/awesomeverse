@@ -1,6 +1,22 @@
 {
 	"counts": {
 		"likes": 1,
+		"comments": 1,
 		"via": "fediverse"
-	}
+	},
+	"comments": [
+		{
+			"id": "117797382308630840",
+			"parentId": 0,
+			"url": "https://mastodon.social/@fontawesome/117797382308630840",
+			"author": {
+				"name": "Font Awesome",
+				"url": "https://mastodon.social/@fontawesome",
+				"avatarUrl": "https://files.mastodon.social/accounts/avatars/116/007/580/585/820/350/original/e86e5974126c82ef.jpg"
+			},
+			"date": "2026-12-16T18:23:28.759Z",
+			"content": "<p>Playing doesn&#39;t require an account or login. Go to fontawesome.com/puzzle and play today&#39;s puzzle. Accounts are optional, but if you like to have bragging rights, sign up and you get streaks, badges, the archive, and daily email.</p>",
+			"via": "fediverse"
+		}
+	]
 }
