@@ -1,6 +1,37 @@
 {
 	"counts": {
+		"likes": 2,
+		"reposts": 1,
+		"comments": 2,
 		"quotes": 2,
 		"via": "bluesky"
-	}
+	},
+	"comments": [
+		{
+			"id": "at://did:plc:spcmfh6ub7op2y2rrondrfwg/app.bsky.feed.post/3n4xphedrac2a",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/fontawesome.com/post/3n4xphedrac2a",
+			"author": {
+				"name": "Font Awesome",
+				"url": "https://bsky.app/profile/fontawesome.com",
+				"avatarUrl": "bafkreifsi5zgl22723hz5bbnpimcu-14D6o86fxh8M.webp"
+			},
+			"date": "2026-12-18T19:17:07.786Z",
+			"content": "<p>Jory is collecting feedback. Are the puzzles too hard? Too easy? Need more hearts or poo emojis? Use the gear icon on the puzzle page or email feedback@fontawesome.com. He reads every note personally, so be nice. Or don't. Either way the puzzle gets better.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xpmacfgk2t",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xpmacfgk2t",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:xpchjovbk6sxl3bv74z7cs54/bafkreie4yypxcxrte6shppdo6glzt7gtmueprazp3xndeksuw2uid2ecfm"
+			},
+			"date": "2026-12-18T19:19:51.323Z",
+			"content": "<p>today’s puzzle was very good thank you</p>",
+			"via": "bluesky"
+		}
+	]
 }

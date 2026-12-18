@@ -1,6 +1,22 @@
 {
 	"counts": {
 		"likes": 1,
+		"comments": 1,
 		"via": "fediverse"
-	}
+	},
+	"comments": [
+		{
+			"id": "117808928928480400",
+			"parentId": 0,
+			"url": "https://mastodon.social/@fontawesome/117808928928480400",
+			"author": {
+				"name": "Font Awesome",
+				"url": "https://mastodon.social/@fontawesome",
+				"avatarUrl": "https://files.mastodon.social/accounts/avatars/116/007/580/585/820/350/original/e86e5974126c82ef.jpg"
+			},
+			"date": "2026-12-18T19:19:56.194Z",
+			"content": "<p>Part of the reason for the daily puzzle email is honest: inbox providers penalize senders who only email now and then. Jory&#39;s fix is to send something people actually want every day, with no marketing in it. Seems like a fair trade.</p>",
+			"via": "fediverse"
+		}
+	]
 }
