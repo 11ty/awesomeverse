@@ -8,8 +8,6 @@ date: 2026-10-01T22:20:21.620Z
 metadata:
   name: '@11ty/eleventy-plugin-rss'
   version: 3.1.0
-  distTags:
-    - latest
   license: MIT
   repository: https://github.com/11ty/plugin-rss
   tags:
@@ -18,7 +16,7 @@ metadata:
   uuid: 11ty/import::npm::@11ty/eleventy-plugin-rss::3.1.0
   type: npm
   url: https://www.npmjs.com/package/@11ty/eleventy-plugin-rss/v/3.1.0
-  importHash: adce7b49b011b193
+  importHash: 19df6d3465d3802f
 tags:
   - eleventy
   - eleventy-plugin
