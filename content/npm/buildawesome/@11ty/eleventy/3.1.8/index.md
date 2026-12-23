@@ -8,8 +8,6 @@ date: 2026-11-03T15:58:04.113Z
 metadata:
   name: '@11ty/eleventy'
   version: 3.1.8
-  distTags:
-    - latest
   license: MIT
   repository: https://github.com/11ty/buildawesome
   tags:
@@ -32,7 +30,7 @@ metadata:
   uuid: 11ty/import::npm::@11ty/eleventy::3.1.8
   type: npm
   url: https://www.npmjs.com/package/@11ty/eleventy/v/3.1.8
-  importHash: 9d33ed50bfcb919b
+  importHash: a8c1f3ac288c5053
 tags:
   - static-site-generator
   - static-site

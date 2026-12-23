@@ -10,8 +10,6 @@ date: 2026-12-16T16:37:06.057Z
 metadata:
   name: '@11ty/posthtml-core'
   version: 1.0.1
-  distTags:
-    - latest
   license: MIT
   repository: https://github.com/11ty/eleventy-utils
   tags:
@@ -23,7 +21,7 @@ metadata:
   uuid: 11ty/import::npm::@11ty/posthtml-core::1.0.1
   type: npm
   url: https://www.npmjs.com/package/@11ty/posthtml-core/v/1.0.1
-  importHash: be1e4c555c9b25aa
+  importHash: 9a19a531f06fdbbe
 tags:
   - eleventy
   - posthtml
