@@ -25,12 +25,25 @@
 			"date": "2026-12-10T15:47:01.362Z",
 			"content": "<p>Dig into the details with the docs: <a href=\"https://webawesome.com/docs/components/ambiance#palette-colors\">webawesome.com/docs/compone...</a></p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ovpvdxvzlyqvx3j6ac3ur2wl/app.bsky.feed.post/3n5sw2arfxs2k",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/toolninjas.bsky.social/post/3n5sw2arfxs2k",
+			"author": {
+				"name": "ToolNinjas",
+				"url": "https://bsky.app/profile/toolninjas.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ovpvdxvzlyqvx3j6ac3ur2wl/bafkreicsfjj77x5eojqfrvzcixukbacmacrbes2v6hwyh3npl6dthkxm2m"
+			},
+			"date": "2026-12-29T14:56:56.964Z",
+			"content": "<p>When deriving colors from arbitrary photos, it's useful to keep fixed fallback values on the custom properties so the layout stays readable before the image loads or if it fails.</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 8,
+		"likes": 9,
 		"reposts": 1,
-		"comments": 2,
+		"comments": 3,
 		"quotes": 1,
 		"via": "bluesky"
 	}
